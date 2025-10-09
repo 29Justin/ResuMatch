@@ -12,6 +12,8 @@ A Node.js backend API that combines job search functionality with AI-powered res
 
 ## Setup
 
+Updated
+
 ### Prerequisites
 
 - Node.js (v14 or higher)
